@@ -1,19 +1,33 @@
 # Hi, I'm reinaldyalt
 
-I'm a developer working mostly in the Stellar ecosystem. I like fixing bugs, writing tests, and keeping code clean.
+Open-source bounty hunter working in the Stellar ecosystem. I find issues, write the fix with tests, and get it merged.
 
-Right now I'm contributing to open-source bounties and building small developer tools.
+## Results
+
+- 9 pull requests merged across 5 Stellar projects (Lens, Bimex, lumena, ShoeSafari, sci-healthcare-backend), October 2026
+- Drips Wave 10: 700 points from 6 entries, $6 paid out
+- Frantic: $15 earned from 4 paid deliveries, each rated excellent 5/5
+- 5 pull requests open, including 1 draft (microG GmsCore)
 
 ## Featured Ecosystem Contributions
 
 | Project / Repository | Focus & Core Contributions | Status |
 | --- | --- | --- |
-| [Lens](https://github.com/reinaldyalt/Lens) | Unified Stellar price API: per-route Cache-Control policy, standardized route validation on zod with a shared error formatter | Merged |
-| [Bimex](https://github.com/reinaldyalt/Bimex) | Social impact crowdfunding on Stellar and Soroban: minimum coverage thresholds in CI, documented PR re-application flow | Merged |
-| [sci-healthcare-backend](https://github.com/reinaldyalt/sci-healthcare-backend) | Care-voucher protocol indexer and read API: sparse fieldsets on list routes | Merged |
-| [lumena](https://github.com/reinaldyalt/lumena) | React authentication: pre-built LumenConnectModal, SSR-safe hydration guards for browser crypto and WebAuthn | Merged |
-| [ShoeSafari](https://github.com/reinaldyalt/ShoeSafari) | Stellar and Soroban payments: blocked testnet friendbot actions on mainnet, unit tests for network mismatch protection | Merged |
-| [GmsCore](https://github.com/reinaldyalt/GmsCore) | Android Nearby Share: wired the public Connections API to the Nearby Share engine | Draft PR |
+| [Lens](https://github.com/Divinity-Labs/Lens) | Unified Stellar price API: per-route Cache-Control policy, standardized route validation on zod with a shared error formatter | Merged |
+| [Bimex](https://github.com/David1984TK/Bimex) | Social impact crowdfunding on Stellar and Soroban: minimum coverage thresholds in CI, documented PR re-application flow | Merged |
+| [sci-healthcare-backend](https://github.com/Godgift-care/sci-healthcare-backend) | Care-voucher protocol indexer and read API: sparse fieldsets on list routes | Merged |
+| [lumena](https://github.com/utilityjnr1/lumena) | React authentication: pre-built LumenConnectModal, SSR-safe hydration guards for browser crypto and WebAuthn | Merged |
+| [ShoeSafari](https://github.com/ShoeSafari-Org/ShoeSafari) | Stellar and Soroban payments: blocked testnet friendbot actions on mainnet, unit tests for network mismatch protection | Merged |
+| [GmsCore](https://github.com/microg/GmsCore) | Android Nearby Share: wired the public Connections API to the Nearby Share engine | Draft PR |
+
+## Open Pull Requests
+
+| Project / Repository | Pull Request | Status |
+| --- | --- | --- |
+| [Neko-Playground](https://github.com/Neko-Protocol/Neko-Playground/pull/333) | First hook tests for health-factor math and utils | Open |
+| [sorokeep](https://github.com/TegoLabs/sorokeep/pull/1146) | Secret-scanning check for lumens-vault workflows | Open |
+| [MP-Drips-Kivo](https://github.com/DonCervantes/MP-Drips-Kivo/pull/80) | MIT LICENSE and link from README | Open |
+| [MP-Drips-Kivo](https://github.com/DonCervantes/MP-Drips-Kivo/pull/68) | MIT LICENSE and link from README | Open |
 
 ## Technical Skillset & Tooling
 
