@@ -1,12 +1,13 @@
 # Hi, I'm reinaldyalt
 
-Open-source bounty hunter working in the Stellar ecosystem. I find issues, write the fix with tests, and get it merged.
+Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I find issues, write the fix with tests, and get it merged.
 
 ## Results
 
 - 9 pull requests merged across 5 Stellar projects (Lens, Bimex, lumena, ShoeSafari, sci-healthcare-backend), October 2026
 - Drips Wave 10: 700 points from 6 entries, $6 paid out
-- Frantic: $15 earned from 4 paid deliveries, each rated excellent 5/5
+- Drips Wave 11: in progress, 15 applications pending, 1 assigned (zk-payroll-dashboard #778, PR open)
+- Frantic: $18 earned from 5 paid deliveries, each rated excellent 5/5
 - 5 pull requests open, including 1 draft (microG GmsCore)
 
 ## Featured Ecosystem Contributions
@@ -24,6 +25,7 @@ Open-source bounty hunter working in the Stellar ecosystem. I find issues, write
 
 | Project / Repository | Pull Request | Status |
 | --- | --- | --- |
+| [zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard/pull/948) | Warn when delegated approval expires with its parent role (#778) | Open |
 | [Neko-Playground](https://github.com/Neko-Protocol/Neko-Playground/pull/333) | First hook tests for health-factor math and utils | Open |
 | [sorokeep](https://github.com/TegoLabs/sorokeep/pull/1146) | Secret-scanning check for lumens-vault workflows | Open |
 | [MP-Drips-Kivo](https://github.com/DonCervantes/MP-Drips-Kivo/pull/80) | MIT LICENSE and link from README | Open |
@@ -31,11 +33,17 @@ Open-source bounty hunter working in the Stellar ecosystem. I find issues, write
 
 ## Technical Skillset & Tooling
 
+### Blockchain
+
+![Stellar](https://img.shields.io/badge/Stellar-000000?style=flat)
+![Soroban](https://img.shields.io/badge/Soroban-4F46E5?style=flat)
+
+### Languages & Tooling
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat)
-![Stellar](https://img.shields.io/badge/Stellar-000000?style=flat)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat)
 
