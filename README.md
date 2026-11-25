@@ -4,11 +4,11 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 
 ## Results
 
-- 9 pull requests merged across 5 Stellar projects (Lens, Bimex, lumena, ShoeSafari, sci-healthcare-backend), October 2026
+- 13 pull requests merged across 9 Stellar projects (Lens, Bimex, lumena, ShoeSafari, sci-healthcare-backend, Galaxy-DevKit, kindfi, StellarRoute, soroban-security-portal), October–November 2026
 - Drips Wave 10: 700 points from 6 entries, $6 paid out
-- Drips Wave 11: in progress, 15 applications pending, 1 assigned (zk-payroll-dashboard #778, PR open)
+- Drips Wave 11: 1,200 points from 4 merged PRs (Galaxy #522, kindfi #1144, StellarRoute #1742, Inferara #282); 2 PRs still open (fluxapay #1276, zkpayroll #948)
 - Frantic: $18 earned from 5 paid deliveries, each rated excellent 5/5
-- 5 pull requests open, including 1 draft (microG GmsCore)
+- 6 pull requests open, including 1 draft (microG GmsCore)
 
 ## Featured Ecosystem Contributions
 
@@ -19,6 +19,10 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 | [sci-healthcare-backend](https://github.com/Godgift-care/sci-healthcare-backend) | Care-voucher protocol indexer and read API: sparse fieldsets on list routes | Merged |
 | [lumena](https://github.com/utilityjnr1/lumena) | React authentication: pre-built LumenConnectModal, SSR-safe hydration guards for browser crypto and WebAuthn | Merged |
 | [ShoeSafari](https://github.com/ShoeSafari-Org/ShoeSafari) | Stellar and Soroban payments: blocked testnet friendbot actions on mainnet, unit tests for network mismatch protection | Merged |
+| [Galaxy-DevKit](https://github.com/Galaxy-KJ/Galaxy-DevKit) | Fix REST api_key query leak (#518) and CLI liquidity pool resolution (#519) | Merged |
+| [kindfi](https://github.com/kindfi-org/kindfi) | Use RPC for recent contract state and leave payment history to the indexer (#1135) | Merged |
+| [StellarRoute](https://github.com/StellarRoute/StellarRoute) | Offline network banner (CARD-55) and activity CSV export (CARD-51) for cards (#1689, #1686) | Merged |
+| [soroban-security-portal](https://github.com/Inferara/soroban-security-portal) | Fix report search 500 on unknown or capitalised sortBy (#279) | Merged |
 | [GmsCore](https://github.com/microg/GmsCore) | Android Nearby Share: wired the public Connections API to the Nearby Share engine | Draft PR |
 
 ## Open Pull Requests
@@ -26,6 +30,7 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 | Project / Repository | Pull Request | Status |
 | --- | --- | --- |
 | [zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard/pull/948) | Warn when delegated approval expires with its parent role (#778) | Open |
+| [fluxapay_contract](https://github.com/MetroLogic/fluxapay_contract/pull/1276) | Gracefully stop indexer on SIGTERM (#1264) | Open |
 | [Neko-Playground](https://github.com/Neko-Protocol/Neko-Playground/pull/333) | First hook tests for health-factor math and utils | Open |
 | [sorokeep](https://github.com/TegoLabs/sorokeep/pull/1146) | Secret-scanning check for lumens-vault workflows | Open |
 | [MP-Drips-Kivo](https://github.com/DonCervantes/MP-Drips-Kivo/pull/80) | MIT LICENSE and link from README | Open |
