@@ -38,6 +38,11 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 | [MP-Drips-Kivo](https://github.com/DonCervantes/MP-Drips-Kivo/pull/80) | MIT LICENSE and link from README | Open |
 | [MP-Drips-Kivo](https://github.com/DonCervantes/MP-Drips-Kivo/pull/68) | MIT LICENSE and link from README | Open |
 
+## Publications
+
+- **Traceable Computation of Candidate Dates for the Beginning of Ramadan Using NASA JPL Horizons Ephemeris Data and Newton-Raphson** — Muhammad Reinaldy Santoso Alaratte, Fata Nidaul Khasanah, Khairunnisa Fadhilla Ramdhania. *Elsains: Jurnal Elektro*, 8(2), 23–30, November 2026. DOI: [10.30996/elsains.v8i2.133821](https://doi.org/10.30996/elsains.v8i2.133821) · [Journal](https://jurnal.untag-sby.ac.id/index.php/EL-SAINS/article/view/133821)
+  - Transparent computational workflow (NASA JPL Horizons ephemeris + Newton-Raphson) for Ramadan start-date candidates in Bekasi; agreed with the official dates in 9 of 10 tested years (2017–2026).
+
 ## Technical Skillset & Tooling
 
 ### Blockchain
