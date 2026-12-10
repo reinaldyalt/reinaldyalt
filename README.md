@@ -12,21 +12,21 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 
 ## Featured Ecosystem Contributions
 
-| Project / Repository | Focus & Core Contributions | Status |
-| --- | --- | --- |
-| [Galaxy-DevKit](https://github.com/Galaxy-KJ/Galaxy-DevKit) | Fix REST api_key query leak (#518) and CLI liquidity pool resolution (#519) | Merged |
-| [kindfi](https://github.com/kindfi-org/kindfi) | Use RPC for recent contract state and leave payment history to the indexer (#1135) | Merged |
-| [StellarRoute](https://github.com/StellarRoute/StellarRoute) | Offline network banner (CARD-55) and activity CSV export (CARD-51) for cards (#1689, #1686) | Merged |
-| [soroban-security-portal](https://github.com/Inferara/soroban-security-portal) | Fix report search 500 on unknown or capitalised sortBy (#279) | Merged |
-| [zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard) | Warn when delegated approval expires with its parent role (#778) | Merged |
-| [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | Fix subtask raising IndexError for *args functions | Merged |
+| Project / Repository | Focus & Core Contributions | PR | Status |
+| --- | --- | --- | --- |
+| [Galaxy-DevKit](https://github.com/Galaxy-KJ/Galaxy-DevKit) | Fix REST api_key query leak (#518) and CLI liquidity pool resolution (#519) | [#522](https://github.com/Galaxy-KJ/Galaxy-DevKit/pull/522) | Merged |
+| [kindfi](https://github.com/kindfi-org/kindfi) | Use RPC for recent contract state and leave payment history to the indexer (#1135) | [#1144](https://github.com/kindfi-org/kindfi/pull/1144) | Merged |
+| [StellarRoute](https://github.com/StellarRoute/StellarRoute) | Offline network banner (CARD-55) and activity CSV export (CARD-51) for cards (#1689, #1686) | [#1742](https://github.com/StellarRoute/StellarRoute/pull/1742) | Merged |
+| [soroban-security-portal](https://github.com/Inferara/soroban-security-portal) | Fix report search 500 on unknown or capitalised sortBy (#279) | [#282](https://github.com/Inferara/soroban-security-portal/pull/282) | Merged |
+| [zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard) | Warn when delegated approval expires with its parent role (#778) | [#948](https://github.com/zkpayroll/zk-payroll-dashboard/pull/948) | Merged |
+| [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | Fix subtask raising IndexError for *args functions | [#6828](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6828) | Merged |
 
 ## Open Pull Requests
 
-| Project / Repository | Pull Request | Status |
-| --- | --- | --- |
-| [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7065) | Fix log_viewer failing on Windows paths with backslashes (#7031) | Open |
-| [fluxapay_contract](https://github.com/MetroLogic/fluxapay_contract/pull/1276) | Gracefully stop indexer on SIGTERM (#1264) | Open |
+| Project / Repository | Pull Request | PR | Status |
+| --- | --- | --- | --- |
+| [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7065) | Fix log_viewer failing on Windows paths with backslashes (#7031) | [#7065](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7065) | Open |
+| [fluxapay_contract](https://github.com/MetroLogic/fluxapay_contract/pull/1276) | Gracefully stop indexer on SIGTERM (#1264) | [#1276](https://github.com/MetroLogic/fluxapay_contract/pull/1276) | Open |
 
 ## Publications
 
