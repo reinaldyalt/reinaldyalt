@@ -4,33 +4,32 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 
 ## Results
 
-- 15 pull requests merged across 11 projects, October–December 2026
+- 16 pull requests merged across 11 projects, October–December 2026
 - Drips Wave 10: 700 points from 6 entries, $6 paid out
 - Drips Wave 11: 1,500 points recorded (1,300 shown) from 5 merged PRs (Galaxy #522, kindfi #1144, StellarRoute #1742, Inferara #282, zkpayroll #948); 1 PR still open (fluxapay #1276, rebased and mergeable)
 - Frantic: $18 earned from 5 paid deliveries, each rated excellent 5/5
-- 7 pull requests open in total
+- 6 pull requests open in total
 
 ## Featured Ecosystem Contributions
 
 | Project / Repository | Focus & Core Contributions | PR | Status |
 | --- | --- | --- | --- |
+| [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | Fix subtask raising IndexError for *args functions; fix log_viewer failing on Windows paths with backslashes | [#6828](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6828), [#7065](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7065) | Merged |
 | [Galaxy-DevKit](https://github.com/Galaxy-KJ/Galaxy-DevKit) | Fix REST api_key query leak (#518) and CLI liquidity pool resolution (#519) | [#522](https://github.com/Galaxy-KJ/Galaxy-DevKit/pull/522) | Merged |
 | [kindfi](https://github.com/kindfi-org/kindfi) | Use RPC for recent contract state and leave payment history to the indexer (#1135) | [#1144](https://github.com/kindfi-org/kindfi/pull/1144) | Merged |
 | [StellarRoute](https://github.com/StellarRoute/StellarRoute) | Offline network banner (CARD-55) and activity CSV export (CARD-51) for cards (#1689, #1686) | [#1742](https://github.com/StellarRoute/StellarRoute/pull/1742) | Merged |
 | [soroban-security-portal](https://github.com/Inferara/soroban-security-portal) | Fix report search 500 on unknown or capitalised sortBy (#279) | [#282](https://github.com/Inferara/soroban-security-portal/pull/282) | Merged |
 | [zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard) | Warn when delegated approval expires with its parent role (#778) | [#948](https://github.com/zkpayroll/zk-payroll-dashboard/pull/948) | Merged |
-| [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | Fix subtask raising IndexError for *args functions | [#6828](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6828) | Merged |
 
 ## Open Pull Requests
 
 | Project / Repository | Pull Request | PR | Status |
 | --- | --- | --- | --- |
-| [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7065) | Fix log_viewer failing on Windows paths with backslashes (#7031) | [#7065](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7065) | Open |
 | [fluxapay_contract](https://github.com/MetroLogic/fluxapay_contract/pull/1276) | Gracefully stop indexer on SIGTERM (#1264) | [#1276](https://github.com/MetroLogic/fluxapay_contract/pull/1276) | Open |
 
 ## Publications
 
-- **Traceable Computation of Candidate Dates for the Beginning of Ramadan Using NASA JPL Horizons Ephemeris Data and Newton-Raphson** — Muhammad Reinaldy Santoso Alaratte, Fata Nidaul Khasanah, Khairunnisa Fadhilla Ramdhania. *Elsains: Jurnal Elektro*, 8(2), 23–30, November 2026. DOI: [10.30996/elsains.v8i2.133821](https://doi.org/10.30996/elsains.v8i2.133821) · [Journal](https://jurnal.untag-sby.ac.id/index.php/EL-SAINS/article/view/133821)
+- **Traceable Computation of Candidate Dates for the Beginning of Ramadan Using NASA JPL Horizons Ephemeris Data and Newton-Raphson**: Muhammad Reinaldy Santoso Alaratte, Fata Nidaul Khasanah, Khairunnisa Fadhilla Ramdhania. *Elsains: Jurnal Elektro*, 8(2), 23–30, November 2026. DOI: [10.30996/elsains.v8i2.133821](https://doi.org/10.30996/elsains.v8i2.133821) · [Journal](https://jurnal.untag-sby.ac.id/index.php/EL-SAINS/article/view/133821)
   - Transparent computational workflow (NASA JPL Horizons ephemeris + Newton-Raphson) for Ramadan start-date candidates in Bekasi; agreed with the official dates in 9 of 10 tested years (2017–2026).
 
 ## Technical Skillset & Tooling
