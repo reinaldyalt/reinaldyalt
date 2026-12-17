@@ -27,6 +27,14 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 | --- | --- | --- |
 | [MetroLogic/fluxapay_contract](https://github.com/MetroLogic/fluxapay_contract) | Gracefully stop indexer on SIGTERM (#1264) | [#1276](https://github.com/MetroLogic/fluxapay_contract/pull/1276) |
 
+## Original Projects
+
+My original projects live under [github.com/mreinaldyalt](https://github.com/mreinaldyalt):
+
+- [IAST](https://github.com/mreinaldyalt/IAST) (International Astronomical Studies): web app computing Ramadan start dates from NASA/JPL Horizons ephemeris data with the Newton-Raphson algorithm, built with Next.js and TypeScript. Live at [iast.duckdns.org](https://iast.duckdns.org)
+- [mlp-rf](https://github.com/mreinaldyalt/mlp-rf): FastAPI backend for MLP and Random Forest models
+- [WebProfilDesa](https://github.com/mreinaldyalt/WebProfilDesa): village profile website for Setia Mekar
+
 ## Publications
 
 - **Traceable Computation of Candidate Dates for the Beginning of Ramadan Using NASA JPL Horizons Ephemeris Data and Newton-Raphson**: Muhammad Reinaldy Santoso Alaratte, Fata Nidaul Khasanah, Khairunnisa Fadhilla Ramdhania. *Elsains: Jurnal Elektro*, 8(2), 23–30, November 2026. DOI: [10.30996/elsains.v8i2.133821](https://doi.org/10.30996/elsains.v8i2.133821) · [Journal](https://jurnal.untag-sby.ac.id/index.php/EL-SAINS/article/view/133821)
