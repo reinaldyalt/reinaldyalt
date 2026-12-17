@@ -48,6 +48,3 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat)
 
-## Also building
-
-- [izanami-protocol-audit](https://github.com/reinaldyalt/izanami-protocol-audit): independent protocol conformance audit, report plus rerunnable check script
