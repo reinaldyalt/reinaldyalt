@@ -5,9 +5,9 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 ## Results
 
 - 17 pull requests merged across 12 projects, October–December 2026
-- Drips Wave 10: 700 points from 6 entries, $6 paid out
+- Drips Wave 10: 700 points from 6 entries
 - Drips Wave 11: 1,500 points recorded (1,300 shown) from 5 merged PRs (Galaxy #522, kindfi #1144, StellarRoute #1742, Inferara #282, zkpayroll #948); 1 PR still open (fluxapay #1276, rebased and mergeable)
-- Frantic: $18 earned from 5 paid deliveries, each rated excellent 5/5
+- Frantic: 5 paid deliveries, each rated excellent 5/5
 
 ## Featured Ecosystem Contributions
 
