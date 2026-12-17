@@ -8,19 +8,18 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 - Drips Wave 10: 700 points from 6 entries, $6 paid out
 - Drips Wave 11: 1,500 points recorded (1,300 shown) from 5 merged PRs (Galaxy #522, kindfi #1144, StellarRoute #1742, Inferara #282, zkpayroll #948); 1 PR still open (fluxapay #1276, rebased and mergeable)
 - Frantic: $18 earned from 5 paid deliveries, each rated excellent 5/5
-- 6 pull requests open in total
 
 ## Featured Ecosystem Contributions
 
 | Project / Repository | Focus & Core Contributions | PR |
 | --- | --- | --- |
-| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) ★ 3.6k | UK AI Security Institute evaluation framework. Fix subtask raising IndexError for *args functions; fix log_viewer failing on Windows paths with backslashes | [#6828](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6828), [#7065](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7065) |
-| [davz7/MananaSeguro](https://github.com/davz7/MananaSeguro) ★ 4 | Add Netlify security headers and externalize static page scripts (#145) | [#159](https://github.com/davz7/MananaSeguro/pull/159) |
-| [Galaxy-KJ/Galaxy-DevKit](https://github.com/Galaxy-KJ/Galaxy-DevKit) ★ 10 | Fix REST api_key query leak (#518) and CLI liquidity pool resolution (#519) | [#522](https://github.com/Galaxy-KJ/Galaxy-DevKit/pull/522) |
-| [kindfi-org/kindfi](https://github.com/kindfi-org/kindfi) ★ 24 | Use RPC for recent contract state and leave payment history to the indexer (#1135) | [#1144](https://github.com/kindfi-org/kindfi/pull/1144) |
-| [StellarRoute/StellarRoute](https://github.com/StellarRoute/StellarRoute) ★ 6 | Offline network banner (CARD-55) and activity CSV export (CARD-51) for cards (#1689, #1686) | [#1742](https://github.com/StellarRoute/StellarRoute/pull/1742) |
-| [Inferara/soroban-security-portal](https://github.com/Inferara/soroban-security-portal) ★ 11 | Fix report search 500 on unknown or capitalised sortBy (#279) | [#282](https://github.com/Inferara/soroban-security-portal/pull/282) |
-| [zkpayroll/zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard) ★ 8 | Warn when delegated approval expires with its parent role (#778) | [#948](https://github.com/zkpayroll/zk-payroll-dashboard/pull/948) |
+| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | UK AI Security Institute evaluation framework. Fix subtask raising IndexError for *args functions; fix log_viewer failing on Windows paths with backslashes | [#6828](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6828), [#7065](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7065) |
+| [davz7/MananaSeguro](https://github.com/davz7/MananaSeguro) | Add Netlify security headers and externalize static page scripts (#145) | [#159](https://github.com/davz7/MananaSeguro/pull/159) |
+| [Galaxy-KJ/Galaxy-DevKit](https://github.com/Galaxy-KJ/Galaxy-DevKit) | Fix REST api_key query leak (#518) and CLI liquidity pool resolution (#519) | [#522](https://github.com/Galaxy-KJ/Galaxy-DevKit/pull/522) |
+| [kindfi-org/kindfi](https://github.com/kindfi-org/kindfi) | Use RPC for recent contract state and leave payment history to the indexer (#1135) | [#1144](https://github.com/kindfi-org/kindfi/pull/1144) |
+| [StellarRoute/StellarRoute](https://github.com/StellarRoute/StellarRoute) | Offline network banner (CARD-55) and activity CSV export (CARD-51) for cards (#1689, #1686) | [#1742](https://github.com/StellarRoute/StellarRoute/pull/1742) |
+| [Inferara/soroban-security-portal](https://github.com/Inferara/soroban-security-portal) | Fix report search 500 on unknown or capitalised sortBy (#279) | [#282](https://github.com/Inferara/soroban-security-portal/pull/282) |
+| [zkpayroll/zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard) | Warn when delegated approval expires with its parent role (#778) | [#948](https://github.com/zkpayroll/zk-payroll-dashboard/pull/948) |
 
 ## Open Pull Requests
 
