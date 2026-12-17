@@ -32,8 +32,6 @@ Blockchain developer and open-source bounty hunter in the Stellar ecosystem. I f
 My original projects live under [github.com/mreinaldyalt](https://github.com/mreinaldyalt):
 
 - [IAST](https://github.com/mreinaldyalt/IAST) (International Astronomical Studies): web app computing Ramadan start dates from NASA/JPL Horizons ephemeris data with the Newton-Raphson algorithm, built with Next.js and TypeScript. Live at [iast.duckdns.org](https://iast.duckdns.org)
-- [mlp-rf](https://github.com/mreinaldyalt/mlp-rf): FastAPI backend for MLP and Random Forest models
-- [WebProfilDesa](https://github.com/mreinaldyalt/WebProfilDesa): village profile website for Setia Mekar
 
 ## Publications
 
